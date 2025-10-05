@@ -1,0 +1,17 @@
+{
+  "name": "Francisco Solis's Start Page",
+  "short_name": "Start",
+  "description": "Tu página de inicio personalizada con búsqueda inteligente",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "640x480",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
